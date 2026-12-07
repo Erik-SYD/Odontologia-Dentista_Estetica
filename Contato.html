@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Seu Nome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Melissa Caroline Menezes de Melo</h1>
+            <p class="subtitulo">Dentista Estética</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Sobre Mim</a></li>
+                    <li><a href="portfolio.html">Experiências & Projetos</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>Entre em Contato</h2>
+            <p>Tem alguma oportunidade, proposta ou dúvida? Preencha o formulário abaixo e retornarei o mais breve possível.</p>
+
+            <form class="formulario-contato" action="#" method="post">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+                <label for="assunto">Assunto:</label>
+                <input type="text" id="assunto" name="assunto" placeholder="Ex: Clareamento dental . . ." required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui . . ." required></textarea>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Seu Nome Completo. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
